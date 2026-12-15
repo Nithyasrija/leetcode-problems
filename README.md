@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Nithyasrija/leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nithyasrija/leetcode-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Dynamic Programming
 |  |
@@ -16,5 +17,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Nithyasrija/leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nithyasrija/leetcode-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Nithyasrija/leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Nithyasrija/leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
