@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/Nithyasrija/leetcode-problems/tree/master/1844-replace-all-digits-with-characters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nithyasrija/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
 | ------- |
@@ -32,4 +33,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Nithyasrija/leetcode-problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nithyasrija/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nithyasrija/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nithyasrija/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nithyasrija/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
