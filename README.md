@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nithyasrija/leetcode-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Nithyasrija/leetcode-problems/tree/master/1844-replace-all-digits-with-characters) |
 | [2262-total-appeal-of-a-string](https://github.com/Nithyasrija/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nithyasrija/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nithyasrija/leetcode-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Nithyasrija/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nithyasrija/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
